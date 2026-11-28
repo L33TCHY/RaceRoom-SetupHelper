@@ -28,11 +28,11 @@ Kostenloses Setup-Tool für **RaceRoom Racing Experience**. Es liest die Live-Da
 
 | Bereich | Was du bekommst |
 |---|---|
-| Reifen | Sturz und Reifendruck aus den Temperaturen (ab 15 km Messdistanz, am genauesten ab 25 km) |
-| Fahrverhalten | Unter-/Übersteuern je Kurvenphase mit passenden Setup-Hebeln |
+| Reifen | Sturz (Empfehlung in Worten, z. B. „0,2° mehr neg.“) und Reifendruck aus den Temperaturen (ab 15 km Messdistanz, am genauesten ab 25 km) |
+| Fahrverhalten | Unter-/Übersteuern je Kurvenphase mit passenden Setup-Hebeln, Bremsbalance als Zahl, automatischer Vorher/Nachher-Vergleich nach jedem Garagenbesuch, Merkliste je Auto, Strecke und Layout |
 | FFB | Clipping und Empfehlung für den FFB MULTIPLIER |
 | Eingabegeräte | Bremse, Gas und Lenkrad aus den Rohwerten |
-| Tank | Verbrauch pro Runde, Rennrechner, Rundenzahl über den Führenden |
+| Tank | Verbrauch pro Runde, Rennrechner, Rundenzahl über den Führenden, Spritspar-Hinweis mit sparsamerer Motor-Map |
 | Overlays | Setup, Strecke, Reifen, Schaden – einzeln verschieb-, skalier- und transparent einstellbar |
 
 RaceRoom im **randlosen Fenster- oder Fenstermodus** spielen, sonst sind die Overlays nicht sichtbar.
@@ -91,11 +91,11 @@ Free setup tool for **RaceRoom Racing Experience**. It reads the game's live dat
 
 | Area | What you get |
 |---|---|
-| Tyres | Camber and tyre pressure from temperatures (from 15 km measured distance, most accurate from 25 km) |
-| Handling | Understeer/oversteer per corner phase with matching setup levers |
+| Tyres | Camber (advice in words, e.g. "0.2° more neg.") and tyre pressure from temperatures (from 15 km measured distance, most accurate from 25 km) |
+| Handling | Understeer/oversteer per corner phase with matching setup levers, numeric brake bias, automatic before/after comparison after every garage visit, history per car, track and layout |
 | FFB | Clipping and a recommendation for the FFB MULTIPLIER |
 | Input devices | Brake, throttle and wheel from the raw inputs |
-| Fuel | Consumption per lap, race calculator, lap count based on the leader |
+| Fuel | Consumption per lap, race calculator, lap count based on the leader, fuel-saving hint with a more economical engine map |
 | Overlays | Setup, track, tyres, damage – each movable, scalable and with its own opacity |
 
 Play RaceRoom in **borderless windowed or windowed mode**, otherwise the overlays are not visible.
@@ -132,3 +132,4 @@ The Setup Helper is and stays free. If it found you some lap time and you'd like
 ### Notice
 
 Unofficial fan tool by L33TCH. Not affiliated with KW Studios or the rights holders of RaceRoom, neither endorsed nor reviewed by them. RaceRoom and all car and track names belong to their respective owners. Freeware – see [licence](LIZENZ_LICENSE.txt) (German version binding, English translation included).
+
